@@ -70,4 +70,4 @@ for the list, the offline view + Retry, the form and the camera permission.
   `Users-1.0.1+2-macos.zip` + `symbols/app.darwin-{arm64,x86_64}.symbols` (folder gitignored)
 - [x] macOS identity: `Users.app`, bundle id `kz.myrzabayev.users`, `network.client` entitlement
 - [ ] release installed from the file and opened — `screenshot_about_release.png`
-- [ ] GitHub Release v1.0.1 with the build attached — `screenshot_release_page.png`
+- [x] GitHub Release v1.0.1 with the build attached — https://github.com/Rusikkooo/Flutter2026/releases/tag/v1.0.1 (`screenshot_release_page.png` to add)
